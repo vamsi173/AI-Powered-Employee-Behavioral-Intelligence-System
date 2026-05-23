@@ -1,0 +1,32 @@
+# Sensitive environment variables (API keys)
+.env
+.env.local
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# Large CSV Datasets (GitHub blocks files > 100MB; employee_data.csv is 270MB!)
+data/*.csv
+*.csv
+*.backup
+
+# Vector store database indexes (can be rebuilt dynamically)
+vectorstore/faiss_index/
+
+# OS-specific files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
